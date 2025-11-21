@@ -1,0 +1,12 @@
+langgraph
+langchain-groq
+langchain-tavily
+dotenv
+mplfinance
+yfinance
+scikit-learn
+tensorflow
+Django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
